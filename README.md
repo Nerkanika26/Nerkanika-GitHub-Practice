@@ -35,3 +35,4 @@ Excel, SQL, Python, Power BI, Machine Learning and Generative AI.
 ## Skills
 Excel · SQL (MySQL) · Python · Pandas · Power BI · Statistics · Machine Learning · LLMs & RAG · Git
 >>>>>>> f80ddc54d7651a3757d170c0bb2ff9b813e2dd3d
+>>>>>>> Learning Git and GitHub - Pull Practice
