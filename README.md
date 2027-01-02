@@ -1,39 +1,53 @@
 # Hi, I'm Nerkanika N 👋
 
-Aspiring Data Analyst / AI Engineer building practical projects in Excel, SQL, Python, Power BI, Machine Learning and Generative AI.
+Aspiring Data Analyst and AI/ML Engineer passionate about learning data analytics and building practical projects.
 
-🎓 B.E Computer Science and Engineering — Vivekanandha College of Technology for Women, Final Year
+## About Me
 
-Currently: PCGAI — Professional Certificate in Generative AI Engineering & Analytics
+- 🎓 Final-year student at Vivekanandha College of Technology for Women.
+- 📚 Currently pursuing Data Analytics with Python and Generative AI at Anudip Foundation.
+- 💡 Interested in Data Analytics, Machine Learning and Generative AI.
+- 🌱 Continuously improving my technical and problem-solving skills.
 
-Learning: Excel, SQL, Python, Power BI and AI/ML
+## Learning
 
-Reach me: nerkanikas@gmail.com
+- Excel
+- SQL (MySQL)
+- Python
+- Power BI
+- Statistics
+- Machine Learning
+- Generative AI
 
 ## Projects
 
-| Project | Tools | What it shows |
+| Project | Tools | Description |
 |---|---|---|
-| GreenLeaf Distributor Analytics | Excel | Data cleaning, lookups, pivots, dashboard |
-| More projects coming | | |
-
-## Module Progress
-
-| Module | Project | Link |
-|---|---|---|
-| Excel | | |
-| SQL | | |
-| Statistics | | |
-| Power BI | | |
-| Python | | |
-| Machine Learning | | |
-| GenAI | | |
-| Capstone | | |
+| GreenLeaf Distributor Analytics | Excel | Data cleaning, analysis and interactive dashboard |
+| PayWave Payment Analytics | MySQL | SQL queries and payment data analysis |
 
 ## Skills
 
-Excel · SQL (MySQL) · Python · Pandas · Power BI · Statistics · Machine Learning · Git
+Excel · SQL · Python · Pandas · Power BI · Statistics · Git · GitHub
 
-Progress log: [daily-log.md](daily-log.md)
+## Learning Progress
 
-This is my Git Pull Practice.
+| Module | Status |
+|---|---|
+| Excel | Completed |
+| SQL | In Progress |
+| Statistics | Learning |
+| Power BI | Learning |
+| Python | Learning |
+| Machine Learning | Learning |
+| Generative AI | Learning |
+
+## Connect With Me
+
+- Email: [nerkanikas@gmail.com](mailto:nerkanikas@gmail.com)
+- LinkedIn: [My LinkedIn Profile](https://www.linkedin.com/in/nerkanika-n-1471012a1/)
+- GitHub: [Nerkanika26](https://github.com/Nerkanika26)
+
+---
+
+*Learning, Practicing and Growing Every Day!* 🚀
